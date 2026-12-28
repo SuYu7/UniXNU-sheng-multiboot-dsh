@@ -46,7 +46,7 @@ from pathlib import Path
 p = Path(sys.argv[1])
 s = p.read_text()
 old = 'static const char wanted[] = "userdata";'
-new = 'static const char wanted[] = "unixnu";'
+new = 'static const char wanted[] = "macos";'
 if old not in s:
     raise SystemExit('dsh dual-boot patch: expected RootLayout.h anchor not found')
 s = s.replace(old, new, 1)
